@@ -436,3 +436,8 @@ Add screenshots of the complete circuit, normal load operation and a fault condi
 - [TI LM35 temperature sensor](https://www.ti.com/product/LM35)
 - [NXP PCF8574 / PCF8574A datasheet](https://www.nxp.com/docs/en/data-sheet/PCF8574_PCF8574A.pdf)
 - [Analog Devices DS1307 RTC datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ds1307.pdf)
+
+
+## Circuit diagram screenshot
+
+![IMAGE](image.png)
