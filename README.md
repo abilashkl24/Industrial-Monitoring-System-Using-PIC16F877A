@@ -440,7 +440,7 @@ Add screenshots of the complete circuit, normal load operation and a fault condi
 
 ## Circuit diagram screenshot
 
-![Circuit diagram screenshot](Circuit diagram screenshot image.png)
+![Circuit diagram screenshot](image.png)
 
 ## Normal and fault condition simulation screenshots
 
